@@ -1,0 +1,12 @@
+{
+  "name": "uk-vat-tools",
+  "version": "0.1.0",
+  "description": "Zero-dependency UK VAT calculations: add VAT, remove VAT, VAT amount, and filing deadline dates.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": { ".": "./src/index.js" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["vat", "uk", "tax", "calculator", "hmrc"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
